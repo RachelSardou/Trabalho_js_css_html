@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+    <p>Buscador de Letras</p>
+    <input type="text" id="artista" placeholder="Nome do artista">
+    <input type="text" id="musica" placeholder="Nome da música">
+    <br>
+    <button onclick="buscarLetra()">Buscar Letra</button>
+    <div id="resultado"></div>
+    </div>
+
+    <div id="wrapper">
+    <h1>Confira as bandas mais procuradas:</h1>
+
+    </div>
+        <section id="cards">
+                    
+            <div id="card">
+            <div id="card_img_container">
+            <img src="FRESNO.JPEG"
+            alt="Fresno"
+            >
+            </div>
+            <div id="card_content">
+            <p>Fresno</p>
+            </div>
+            <div id="card_info">
+            <button>Ver letras disponíveis</button>
+            </div>
+            </div>
+
+            <div id="card">
+            <div id="card_img_container">
+            <img src="linkin-park.png"
+            alt="Linkin Park"
+            >
+            </div>
+            <div id="card_content">
+            <p>Linkin Park</p>
+            </div>
+            <div id="card_info">
+            <button>Ver letras disponíveis</button>
+            </div>
+            </div>
+
+            <div id="card">
+            <div id="card_img_container">
+            <img src="bring_me.jpg"
+            alt="Bring Me the Horizon"
+            >
+            </div>
+            <div id="card_content">
+            <p>Bring Me The Horizon</p>
+            </div>
+            <div id="card_info">
+            <button>Ver letras disponíveis</button>
+            </div>
+            </div>
+
+        <section id="form">
+        <form id="formCliente">
+        <input type="hidden" id="indiceEdicao"> <!--vamos esconder voce-->
+        
+        <p>Não encontrou uma letra? Mande pra gente! Estamos trabalhando constantemente em atualizações.</p>
+        <label>Nome:</label>
+        <input type="text" id="nome">
+
+        <label>E-mail:</label>
+        <input type="text" id="email">
+
+        <label>CEP:</label>
+        <input type="text" id="cep" maxlength="9">
+
+        <label>Rua:</label>
+        <input type="text" id="rua">
+
+        <label>Bairro:</label>
+        <input type="text" id="bairro">
+
+        <label>Cidade:</label>
+        <input type="text" id="cidade">
+
+        <label>Estado:</label>
+        <input type="text" id="estado">
+
+        <button  type="submit">Salvar</button>
+
+    </form>
+    </section>
+
+        <script src="script.js"></script>
+</body>
+</html>
