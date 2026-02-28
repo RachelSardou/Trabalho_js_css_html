@@ -1,0 +1,304 @@
+
+    :root {
+        --accent-cyan: black;
+        --card-color: white;
+        --card-color-hover: yellowgreen;
+        --highlight:aliceblue;
+    }
+   
+    *{
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    /*************************Header******************/
+
+
+    header{
+        padding: 15px;
+        background-color: grey;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: black;
+        text-align: center;
+        justify-content: center;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 9999;
+        
+    }
+    
+    .links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+    header div{
+        text-align: center;
+
+    }
+
+    header div a{
+        color: var(--highlight);
+        display: inline-block;
+        font-size: 18px;
+        line-height: 28px;
+        margin: 0 16px;
+        text-decoration: none;
+        transition: 500ms;
+    }
+
+    header div a:hover{
+        color: var(--accent-cyan);
+        transform: scale(1.2);
+        transition: color transform 500ms;
+
+    }
+
+
+    #index-pag{
+        padding-top: 40px;
+    }
+
+
+    .container {
+    background-color: rgb(37, 37, 35);
+    padding: 120px 10px;
+    color: white;
+    margin: 0 auto;
+    width: 50%;
+    text-align: center;
+
+    }
+
+    #resultado {
+    line-height: 1.8;
+    white-space: pre-line;   
+    }
+
+    .container button {
+    display: block;
+    width: 15%;
+    padding: 10px;
+    margin-top: 15px;
+    margin: 20px auto;
+    background-color: yellowgreen;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+
+    }
+
+    .container button:hover {
+    background-color: yellowgreen;
+    }
+
+    input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px;
+
+    }
+
+    body{
+        background-color:blanchedalmond;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        width: 100%;
+        color: black;
+    }
+
+
+
+
+
+    /***************Sobre*/
+
+
+
+    #wrapper{
+        text-align: center;
+        padding: 20px;
+        
+    }
+
+    #wrapper img{
+        border-radius: 10px;
+        transition: .5s;
+        max-width: 100%;
+    }
+
+
+    #wrapper h1{
+        font-size: 42px;
+        line-height: 52px;
+        font-weight: bold;
+        padding-top: 20px;
+    }
+    
+    #wrapper h2{
+        font-size: 24px;
+        line-height: 52px;
+        opacity: 75%;
+        font-weight: normal;
+        margin : 6px;
+    }
+
+    #wrapper p{
+        max-width: 500px;
+        margin: 32px auto;
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    #wrapper a{
+        color: var(--accent-cyan);
+    }
+  
+
+    /*------CARDS------*/
+
+
+    /***********These two media rules make the card rows responsive*/
+    /*The cards are expected to be about 250px width each*/
+
+
+
+    @media (min-width: 560px) {
+        #cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        #card_info p{
+            font-size: 17px;
+        }
+    }
+
+    @media (min-width: 820px) {
+        #cards {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        #card_info p{
+            font-size: 15px;
+        }
+    }
+
+    /******************************************************************/
+
+
+    #cards{
+        color: var(--highlight);
+        max-width: 900px;
+        margin: 0 auto;
+        display: grid;
+        position: relative;
+        /*grid-template-columns: 1fr 1fr 1fr;*/
+        gap: 20px;
+        padding: 20px;
+        z-index: 1;
+    }
+
+    #card{
+        margin: auto;
+        border-radius: 10px;
+        border: 3px solid var(--accent-cyan);
+        text-align: center;
+        max-width: 100% ;
+        /*max-width: 250px;*/
+        background-color: var(--card-color);
+        transition: all 500ms;
+    }
+
+    #card:hover{
+
+        transform: scale(1.05);
+        background-color:var(--card-color-hover) ;
+        transition: all 500ms;
+    }
+
+
+
+
+    #card_img_container img{
+        padding: 20px;
+        object-fit: contain;
+        max-width: 80%;
+    }
+
+
+
+    #card_content{
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bolder;
+        height: 50px;
+        
+    }
+
+    #card_info{
+        font-size: 23px;
+        margin: auto;
+        opacity: 85%;
+        min-height: 100px;
+    }
+
+    #card_info p, button{
+        margin: auto;
+        max-width: 90%;
+        padding-bottom: 10px;
+        display: block;
+        width: 40%;
+        padding: 10px;
+        margin-top: 15px;
+        margin: 20px auto;
+        background-color: white;
+        color: yellowgreen;
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+
+
+    /*--------CONTATO FORMS--------*/
+
+    #form {
+        background-color: antiquewhite;
+        max-width: 500px;
+        color:black;
+        border-radius: 10px;
+        padding: 30px;
+        margin: 40px auto;
+        font-weight: bolder;
+        text-align: center;
+    
+    }
+
+    #form input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px;
+
+    }
+
+    #form button {
+    display: block;
+    width: 20%;
+    padding: 10px;
+    margin-top: 15px;
+    margin: 20px auto;
+    background-color: yellowgreen;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+
+    }
+
+    #form button:hover {
+    background-color: yellowgreen;
+    }
+

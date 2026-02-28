@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+   <header>
+    <nav class="links">
+        <a href="home.html">Início</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+    <section id="home"><br>
+    <h1>letras.com | Seu acervo de músicas on-line.</h1><br>
+    </section>
+    </header>
+<body>
+       <section id="Buscar Letra">
+    <div class="container"><br>
+    <h1>Buscador de Letras</h1><br><br>
+    <input type="text" id="artista" placeholder="Nome do artista">
+    <input type="text" id="musica" placeholder="Nome da música">
+    <br>
+    <button onclick="buscarLetra()">Buscar Letra</button><br><br>
+    <div id="resultado"></div><br>
+    </div>
+
+    <div id="wrapper">
+    <h1>Confira as bandas mais procuradas:</h1>
+    </div>
+
+        <section id="cards">
+                    
+            <div id="card">
+            <div id="card_img_container">
+            <img src="FRESNO.JPEG"
+            alt="Fresno"
+            >
+            </div>
+            <div id="card_content">
+            <p>Fresno</p>
+            </div>
+            <div id="card_info">
+            <button>Letras disponíveis</button>
+            </div>
+            </div>
+
+            <div id="card">
+            <div id="card_img_container">
+            <img src="linkin-park.png"
+            alt="Linkin Park"
+            >
+            </div>
+            <div id="card_content">
+            <p>Linkin Park</p>
+            </div>
+            <div id="card_info">
+            <button>Letras disponíveis</button>
+            </div>
+            </div>
+
+            <div id="card">
+            <div id="card_img_container">
+            <img src="bring_me.jpg"
+            alt="Bring Me the Horizon"
+            >
+            </div>
+            <div id="card_content">
+            <p>Bring Me The Horizon</p>
+            </div>
+            <div id="card_info">
+            <button>etras disponíveis</button>
+            </div>
+            </div>
+            </section>
+            </section>
+
+    <section id="Contato">  
+    <section id="form">
+    <form id="formCliente">
+    <input type="hidden" id="indiceEdicao"> <!--vamos esconder voce-->
+        
+    <h2>Não encontrou uma letra? Mande pra gente! Estamos trabalhando constantemente em atualizações.</h2><br>
+    <label>Nome:</label><br>
+    <input type="text" id="nome"><br>
+
+    <label>E-mail:</label><br>
+    <input type="text" id="email"><br>
+
+    <label>CEP:</label><br>
+    <input type="text" id="cep" maxlength="9"><br>
+
+    <label>Rua:</label><br>
+    <input type="text" id="rua"><br>
+
+    <label>Bairro:</label><br>
+    <input type="text" id="bairro"><br>
+
+    <label>Cidade:</label><br>
+    <input type="text" id="cidade"><br>
+
+    <label>Estado:</label><br>
+    <input type="text" id="estado"><br>
+
+    <button  type="submit">Salvar</button>
+
+    </form>
+    </section>
+    </section>  
+       
+<script src="script.js"></script>
+</body>
+</html>
